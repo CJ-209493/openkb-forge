@@ -1,0 +1,28 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Runtime knowledge bases and uploaded material must never enter source control.
+data/
+projects/
+uploads/
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# OpenKB-generated artifacts.
+.openkb/
+wiki/
+raw/
+

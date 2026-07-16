@@ -1,0 +1,16 @@
+.git
+.env
+.venv
+__pycache__
+.pytest_cache
+data
+projects
+dist
+build
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx

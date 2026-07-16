@@ -1,0 +1,4 @@
+rules:
+  - pattern: "(?i)reset.*password|forgot.*password"
+    replacement: "How do I reset my account password?"
+

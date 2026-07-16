@@ -1,0 +1,18 @@
+services:
+  kbforge:
+    build: .
+    ports:
+      - "18080:18080"
+    environment:
+      KBFORGE_CONFIG: /app/config.yaml
+      KB_LLM_BASE_URL: ${KB_LLM_BASE_URL}
+      KB_LLM_MODEL: ${KB_LLM_MODEL}
+      KB_LLM_API_KEY: ${KB_LLM_API_KEY}
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - kbforge-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  kbforge-data:
+

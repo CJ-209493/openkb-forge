@@ -1,0 +1,21 @@
+# Copy to config.yaml. Prefer environment variables for secrets.
+data_dir: ./data
+
+provider:
+  name: default
+  type: openai_compatible
+  model: ${KB_LLM_MODEL:-your-model-name}
+  base_url: ${KB_LLM_BASE_URL:-https://api.openai.com/v1}
+  api_key_env: KB_LLM_API_KEY
+  timeout_seconds: 120
+  response_format: auto
+  extra_headers: {}
+  environment: {}
+
+pipeline:
+  language: en
+  pageindex_threshold: 20
+  rewrite_mode: auto
+  compile_concurrency: 1
+  query_concurrency: 1
+
